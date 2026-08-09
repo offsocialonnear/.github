@@ -27,15 +27,20 @@ NEARBuilders
 <br/>
 🐱 https://github.com/NEARBuilders/near-social-js
 
+sleet-rs
 <br/>
-🐱
-<br/>
-🐱
+🐱 https://github.com/sleet-rs/near-social-rs
 
+sleet-js
+<br/>
+🐱 https://github.com/sleet-js/near-social-tool-box
+
+<!--
 <br/>
 🐱
 <br/>
 🐱
+-->
 
 
 
